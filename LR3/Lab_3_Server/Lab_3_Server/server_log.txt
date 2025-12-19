@@ -1,0 +1,122 @@
+
+=== Logger Server started at 2025-11-21 21:59:35.205 ===
+[2025-12-19 20:19:35.208] [Client:SERVER] Log server started
+[2025-12-19 20:20:31.785] [Client:1] Client connected
+[2025-12-19 20:20:31.785] [Client:1] Hello from client 1 - message 1
+[2025-12-19 20:20:31.786] [Client:1] Client disconnected
+[2025-12-19 20:20:33.801] [Client:2] Client connected
+[2025-12-19 20:20:33.801] [Client:2] Hello from client 1 - message 2
+[2025-12-19 20:20:33.801] [Client:2] Client disconnected
+[2025-12-19 20:20:35.815] [Client:3] Client connected
+[2025-12-19 20:20:35.815] [Client:3] Hello from client 1 - message 3
+[2025-12-19 20:20:35.816] [Client:3] Client disconnected
+[2025-12-19 20:20:37.831] [Client:4] Client connected
+[2025-12-19 20:20:37.832] [Client:4] Client disconnected
+[2025-12-19 20:20:48.066] [Client:5] Client connected
+[2025-12-19 20:20:48.066] [Client:5] Hello from client 1 - message 1
+[2025-12-19 20:20:48.067] [Client:5] Client disconnected
+[2025-12-19 20:20:48.160] [Client:6] Client connected
+[2025-12-19 20:20:48.161] [Client:6] Hello from client 2 - message 1
+[2025-12-19 20:20:48.183] [Client:6] Client disconnected
+[2025-12-19 20:20:50.081] [Client:7] Client connected
+[2025-12-19 20:20:50.082] [Client:7] Hello from client 1 - message 2
+[2025-12-19 20:20:50.095] [Client:7] Client disconnected
+[2025-12-19 20:20:50.190] [Client:8] Client connected
+[2025-12-19 20:20:50.191] [Client:8] Hello from client 2 - message 2
+[2025-12-19 20:20:50.192] [Client:8] Client disconnected
+[2025-12-19 20:20:52.098] [Client:9] Client connected
+[2025-12-19 20:20:52.109] [Client:9] Hello from client 1 - message 3
+[2025-12-19 20:20:52.111] [Client:9] Client disconnected
+[2025-12-19 20:20:52.206] [Client:10] Client connected
+[2025-12-19 20:20:52.221] [Client:10] Hello from client 2 - message 3
+[2025-12-19 20:20:52.224] [Client:10] Client disconnected
+[2025-12-19 20:20:54.113] [Client:11] Client connected
+[2025-12-19 20:20:54.129] [Client:11] Client disconnected
+[2025-12-19 20:20:54.238] [Client:12] Client connected
+[2025-12-19 20:20:54.254] [Client:12] Client disconnected
+[2025-12-19 20:21:12.222] [Client:13] Client connected
+[2025-12-19 20:21:12.224] [Client:13] Hello from client 1 - message 1
+[2025-12-19 20:21:12.226] [Client:13] Client disconnected
+[2025-12-19 20:21:14.238] [Client:14] Client connected
+[2025-12-19 20:21:14.240] [Client:14] Hello from client 1 - message 2
+[2025-12-19 20:21:14.241] [Client:14] Client disconnected
+[2025-12-19 20:21:16.254] [Client:15] Client connected
+[2025-12-19 20:21:16.255] [Client:15] Hello from client 1 - message 3
+[2025-12-19 20:21:16.269] [Client:15] Client disconnected
+[2025-12-19 20:21:18.270] [Client:16] Client connected
+[2025-12-19 20:21:18.298] [Client:16] Client disconnected
+
+=== Logger Server started at 2025-11-21 22:05:44.479 ===
+[2025-12-19 20:26:44.483] [Client:SERVER] Logger server started
+[2025-12-19 20:26:49.051] [Client:1] Client connected
+[2025-12-19 20:26:49.051] [Client:1] Hello from client 1 - message 1
+[2025-12-19 20:26:49.051] [Client:1] Client disconnected
+[2025-12-19 20:26:49.144] [Client:2] Client connected
+[2025-12-19 20:26:49.145] [Client:2] Hello from client 2 - message 1
+[2025-12-19 20:26:49.145] [Client:2] Client disconnected
+[2025-12-19 20:26:51.066] [Client:3] Client connected
+[2025-12-19 20:26:51.067] [Client:3] Hello from client 1 - message 2
+[2025-12-19 20:26:51.067] [Client:3] Client disconnected
+[2025-12-19 20:26:51.160] [Client:4] Client connected
+[2025-12-19 20:26:51.160] [Client:4] Hello from client 2 - message 2
+[2025-12-19 20:26:51.161] [Client:4] Client disconnected
+[2025-12-19 20:26:53.081] [Client:5] Client connected
+[2025-12-19 20:26:53.082] [Client:5] Hello from client 1 - message 3
+[2025-12-19 20:26:53.101] [Client:5] Client disconnected
+[2025-12-19 20:26:53.175] [Client:6] Client connected
+[2025-12-19 20:26:53.176] [Client:6] Hello from client 2 - message 3
+[2025-12-19 20:26:53.198] [Client:6] Client disconnected
+[2025-12-19 20:26:55.097] [Client:7] Client connected
+[2025-12-19 20:26:55.099] [Client:7] Client disconnected
+[2025-12-19 20:26:55.205] [Client:8] Client connected
+[2025-12-19 20:26:55.219] [Client:8] Client disconnected
+
+=== Logger Server started at 2025-12-19 20:38:35.535 ===
+[2025-12-19 20:38:35.538] [Client:SERVER] Logger server started
+[2025-12-19 20:39:07.385] [Client:1] Client connected
+[2025-12-19 20:39:07.385] [Client:1] Hello from client 1 - message 1
+[2025-12-19 20:39:07.385] [Client:1] Client disconnected
+[2025-12-19 20:39:07.472] [Client:2] Client connected
+[2025-12-19 20:39:07.472] [Client:2] Hello from client 2 - message 1
+[2025-12-19 20:39:07.472] [Client:2] Client disconnected
+[2025-12-19 20:39:09.393] [Client:3] Client connected
+[2025-12-19 20:39:09.393] [Client:3] Hello from client 1 - message 2
+[2025-12-19 20:39:09.394] [Client:3] Client disconnected
+[2025-12-19 20:39:09.486] [Client:4] Client connected
+[2025-12-19 20:39:09.486] [Client:4] Hello from client 2 - message 2
+[2025-12-19 20:39:09.487] [Client:4] Client disconnected
+[2025-12-19 20:39:11.395] [Client:5] Client connected
+[2025-12-19 20:39:11.395] [Client:5] Hello from client 1 - message 3
+[2025-12-19 20:39:11.397] [Client:5] Client disconnected
+[2025-12-19 20:39:11.503] [Client:6] Client connected
+[2025-12-19 20:39:11.503] [Client:6] Hello from client 2 - message 3
+[2025-12-19 20:39:11.503] [Client:6] Client disconnected
+[2025-12-19 20:39:13.410] [Client:7] Client connected
+[2025-12-19 20:39:13.410] [Client:7] Client disconnected
+[2025-12-19 20:39:13.518] [Client:8] Client connected
+[2025-12-19 20:39:13.519] [Client:8] Client disconnected
+
+=== Logger Server started at 2025-12-19 20:41:25.926 ===
+[2025-12-19 20:41:25.929] [Client:SERVER] Logger server started
+[2025-12-19 20:41:33.418] [Client:1] Client connected
+[2025-12-19 20:41:33.418] [Client:1] Hello from client 1 - message 1
+[2025-12-19 20:41:33.418] [Client:1] Client disconnected
+[2025-12-19 20:41:33.519] [Client:2] Client connected
+[2025-12-19 20:41:33.519] [Client:2] Hello from client 2 - message 1
+[2025-12-19 20:41:33.520] [Client:2] Client disconnected
+[2025-12-19 20:41:35.435] [Client:3] Client connected
+[2025-12-19 20:41:35.436] [Client:3] Hello from client 1 - message 2
+[2025-12-19 20:41:35.436] [Client:3] Client disconnected
+[2025-12-19 20:41:35.530] [Client:4] Client connected
+[2025-12-19 20:41:35.530] [Client:4] Hello from client 2 - message 2
+[2025-12-19 20:41:35.531] [Client:4] Client disconnected
+[2025-12-19 20:41:37.441] [Client:5] Client connected
+[2025-12-19 20:41:37.441] [Client:5] Hello from client 1 - message 3
+[2025-12-19 20:41:37.442] [Client:5] Client disconnected
+[2025-12-19 20:41:37.550] [Client:6] Client connected
+[2025-12-19 20:41:37.550] [Client:6] Hello from client 2 - message 3
+[2025-12-19 20:41:37.551] [Client:6] Client disconnected
+[2025-12-19 20:41:39.456] [Client:7] Client connected
+[2025-12-19 20:41:39.458] [Client:7] Client disconnected
+[2025-12-19 20:41:39.581] [Client:8] Client connected
+[2025-12-19 20:41:39.582] [Client:8] Client disconnected

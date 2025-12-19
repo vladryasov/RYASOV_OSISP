@@ -1,0 +1,5 @@
+notepad.exe,5000
+mspaint.exe,10000
+Setup.exe,15000
+
+
